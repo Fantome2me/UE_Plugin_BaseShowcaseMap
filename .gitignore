@@ -1,0 +1,25 @@
+﻿# ---- Unreal build output (never committed) ----
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.pdb
+*.obj
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+.vs/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- The showcase level itself ----
+# Content/Map_Showcase/Map_Showcase.umap is 189 MB (16900 landscape components), which is over
+# GitHub's 100 MB per-file limit. It ships in the release assets instead:
+#   Plugin_BaseShowcaseMap.zip          the built plugin, level included
+#   UE_BaseShowcaseMap_Project.zip      the host project, plugin and level included
+# Clone the repo for source and for every other content asset; install from the release to use it.
+Content/Map_Showcase/Map_Showcase.umap
